@@ -1,0 +1,15 @@
+
+body {
+  font-family: Arial, sans-serif;
+  background: #121212;
+  color: white;
+  margin: 0;
+  padding: 0;
+}
+header, footer {
+  background: #1f1f1f;
+  padding: 10px;
+  text-align: center;
+}
+a { color: #ff4081; text-decoration: none; }
+a:hover { text-decoration: underline; }
